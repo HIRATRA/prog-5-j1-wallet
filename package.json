@@ -1,0 +1,24 @@
+{
+  "name": "wallet-project",
+  "version": "1.0.0",
+  "description": "TD - Portefeuille en TypeScript avec ESLint et CI",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist node_modules",
+    "lint": "eslint 'src/**/*.{ts,tsx}'",
+    "test": "jest --coverage",
+    "prepare": "npm run build"
+  },
+  "author": "Hiratra",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.1",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.1.0"
+  }
+}
